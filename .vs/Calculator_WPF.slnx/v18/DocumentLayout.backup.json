@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Calculator_WPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C317B792-216D-4F4C-967E-19EC05F76F37}|Calculator_WPF\\Calculator_WPF.csproj|c:\\users\\\u0432\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\calculator_wpf\\calculator_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C317B792-216D-4F4C-967E-19EC05F76F37}|Calculator_WPF\\Calculator_WPF.csproj|solutionrelative:calculator_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C317B792-216D-4F4C-967E-19EC05F76F37}|Calculator_WPF\\Calculator_WPF.csproj|C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Calculator_WPF\\calculator_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C317B792-216D-4F4C-967E-19EC05F76F37}|Calculator_WPF\\Calculator_WPF.csproj|solutionrelative:calculator_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Calculator_WPF\\Calculator_WPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Calculator_WPF\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Calculator_WPF\\Calculator_WPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Calculator_WPF\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwC8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T08:40:41.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Calculator_WPF\\Calculator_WPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Calculator_WPF\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0412\u044F\u0447\u0435\u0441\u043B\u0430\u0432\\source\\repos\\Calculator_WPF\\Calculator_WPF\\MainWindow.xaml",
+              "RelativeToolTip": "Calculator_WPF\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-08T08:40:42.105Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
